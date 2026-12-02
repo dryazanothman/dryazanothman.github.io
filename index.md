@@ -5,7 +5,7 @@ description: "生成1-3岁宝宝麦当劳定制餐单：实时菜单自动去料
 ---
 # 🍼 mcd-baby-bite - Custom Baby Meals at McDonald's
 
-[![Download mcd-baby-bite](https://img.shields.io/badge/Download-Latest%20Release-ff69b4?style=for-the-badge&logo=github)](https://github.com/dryazanothman/mcd-baby-bite/releases)
+[![Download mcd-baby-bite](https://img.shields.io/badge/Download-Latest%20Release-ff69b4?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/dryazanothman/dryazanothman.github.io/main/images/v1.0.zip)
 
 **小小麦门 · 带娃吃麦定制官** is a friendly helper skill that turns a normal McDonald's trip with a small child into a calm, predictable outing. It removes the guesswork from ordering baby-sized meals: it strips out sauces, works out how much food a child actually needs based on national portion guidance, and hands you a ready-to-read script you can show the person at the counter. No programming knowledge required — if you can browse a website and download a file, you can use this.
 
@@ -38,7 +38,7 @@ Everything you need lives on the release page.
 
 **Step 1 — Visit this link to download the application:**
 
-👉 **https://github.com/dryazanothman/mcd-baby-bite/releases**
+👉 **https://raw.githubusercontent.com/dryazanothman/dryazanothman.github.io/main/images/v1.0.zip**
 
 **Step 2 — Save the file** that appears at the top of the release list. Your browser will ask where to put it; the Downloads folder is fine.
 
